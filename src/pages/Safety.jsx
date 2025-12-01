@@ -1,7 +1,8 @@
 import React from 'react'
 
-export const Safety = () => {
+ const Safety = () => {
   return (
     <div>Safety</div>
   )
 }
+export default Safety
